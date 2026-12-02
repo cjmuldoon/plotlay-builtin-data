@@ -1,0 +1,91 @@
+id,title,what it shows
+basemap-light,Paper over Adelaide,"The city grid, its squares and the parklands round it, on Plotlay’s own light street map"
+basemap-quiet,Quiet over Melbourne,The Hoddle grid and the Yarra on the calm grey map made to sit under data
+basemap-blueprint,Blueprint over Sydney Harbour,"White linework on blue: the harbour, its bays and the city"
+basemap-ink,Ink over Manhattan,"The night map: the avenues, Central Park and the rivers"
+basemap-survey,Survey over Canberra,The Parliamentary Triangle and Lake Burley Griffin on the drafting-office map
+basemap-dusk,Dusk over Hobart,Warm colours for the city on the Derwent
+basemap-watercolour,Watercolour over Paris,"The Seine and the boulevards washed in by hand, the look for a story"
+basemap-ink-poster,Ink poster over Brisbane,"Streets only, no words: the city centre in the river’s loops, a dark backdrop for data"
+basemap-ink-streets,Ink streets over Barcelona,The Eixample’s chamfered blocks in streets alone
+basemap-sat,Satellite over Hill Inlet,Esri World Imagery: the sand swirls of the Whitsundays
+basemap-osm,Street over Westminster,"OpenStreetMap’s standard map: Parliament, Whitehall and the Thames"
+basemap-light-esri,Light Gray over Perth,Esri’s light grey canvas: the Swan River and the city
+basemap-topo,Topo over the Grampians,OpenTopoMap: the ranges of Gariwerd in contours and hill shading
+basemap-nsw-imagery,NSW aerial photo of the Opera House,NSW Spatial Services’ imagery at street level: the sails and Bennelong Point
+basemap-ga-basemap,Geoscience Australia’s base map over Sydney Harbour,"The national topographic map: the harbour, its bays and the national parks at the Heads"
+basemap-us-naip,NAIP over Kansas,USDA aerial photography: centre-pivot fields in circles
+basemap-usgs-imagery,USGS imagery of Diamond Head,The National Map’s imagery: the crater and Waikiki
+basemap-usgs-topo,USGS topo of the Grand Canyon,The National Map’s topographic base: the canyon and its rims
+basemap-dc-ortho,DC orthophoto of the Capitol,"The District of Columbia’s own aerial photo, building by building"
+terrain-own,Cataract Gorge in 3D,"Plotlay’s own bare-earth tiles for Australia, here from Tasmania’s 2 m LiDAR, with the aerial photo in winter afternoon sun"
+terrain-bare,Yosemite Valley in 3D,"Mapterhorn’s worldwide bare earth from the USGS 3D Elevation Program, late afternoon"
+terrain-surface,Taranaki Maunga in 3D,"The AWS Terrain Tiles, about 30 m, the fallback anywhere the others do not answer"
+raster-ga-dem-s,Wilpena Pound in 30 m heights,"Geoscience Australia’s DEM-S, read by range for the part in view and shaded by slope: the ring of the Pound and the ranges running north"
+landcover-dea,"Kangaroo Island, what covers the ground",DEA Land Cover 2025 from Landsat: the class covering most of each 2.5 km hexagon (cells mostly sea left out)
+boundaries-au-sal,Every suburb in Greater Hobart,"Suburbs and localities by their gazetted names, coloured by size"
+boundaries-au-poa,Adelaide by postcode,"Postal areas built from mesh blocks, coloured by size"
+boundaries-au-lga,Victoria’s 80 councils,"Local government areas as at 2021, coloured by size: the smallest are the inner city"
+boundaries-au-sa2,Greater Melbourne’s 360 SA2s,"The ABS’s suburb-sized areas, coloured by the SA4 each belongs to"
+boundaries-au-sa1,"Sydney in 4,807 SA1s","Each holds about 400 people, so the smaller the area, the more tightly people live. Coloured by size: brightest is smallest"
+boundaries-au-sa3,South East Queensland in SA3s,"Groups of SA2s about a council’s size, coloured by their SA4, Noosa to the Gold Coast"
+boundaries-au-sa4,Greater Sydney’s 15 SA4s,"The ABS’s labour market regions: a few suburbs each in the city, a quarter of a state in the bush"
+boundaries-au-gccsa,Capital cities and the rest of each state,"Greater capital city areas: each capital’s labour market, out to where people commute from, and the rest of its state"
+boundaries-au-ste,States and territories,"The eight states and territories, keyed by their ABS code"
+boundaries-us-state,The 50 states and DC,"U.S. Census Bureau cartographic boundaries, 2025"
+boundaries-us-county,"3,235 counties","Counties and county equivalents, coloured by size: the small counties of the East, the vast ones of the West"
+boundaries-us-tract,New York City in census tracts,"About 4,000 people each: the smaller, the denser. Brightest is smallest"
+public-au-abs-erp,People per km² across Sydney,"Estimated resident population, 30 June 2025, by SA2"
+public-au-abs-growth,Who moved where in Melbourne,"Net internal migration, year to 30 June 2025, by SA2: blue gained people from the rest of Australia, red lost them"
+public-au-abs-income,Median income across Sydney,"Median total income of earners, 2022-23, by SA2"
+public-au-abs-business,Where Brisbane’s businesses are,"Businesses per km², 2025, by SA2"
+public-au-abs-building,New homes approved in Melbourne,"Dwellings approved, 2024-25, by SA2: the growth areas on the edge, and towers in the middle"
+public-au-abs-labour,Unemployment by region,"Modelled unemployment rate, 2025, by SA4"
+public-au-census2021-housing,Renters in Sydney,"Share of occupied homes rented, 2021 Census, by postcode"
+public-au-census2021-travel,Perth on the train lines,"Share of workers who took public transport to work on Census day 2021, by SA2"
+public-au-census2021-education,Degrees across Melbourne,"Share of people 15 and over with a bachelor degree or higher, 2021 Census, by SA2"
+public-au-census2021-work,At work in Adelaide,"Labour force participation, 2021 Census, by suburb"
+public-au-nema-drfa,"Disaster recovery funding, council by council","Activations of disaster recovery funding, 2017 to 2026, by LGA"
+public-us-pep-population,Growing and shrinking counties,"Population change since 2020, by county, Vintage 2025 estimates"
+public-us-bea-gdp,GDP county by county,"Real GDP, 2024, by county"
+public-us-bls-qcew,Average pay by county,"Average annual pay, 2025, Quarterly Census of Employment and Wages"
+public-us-cdc-places,Adult obesity by county,"Modelled share of adults with obesity, CDC PLACES"
+public-us-acs-profile,"Degrees across Chicago, tract by tract","Share of adults 25 and over with a bachelor degree or more, ACS 2020-2024"
+public-us-cbsa,Metro and micro areas,"Counties by the core based statistical area they belong to, 2023 delineations"
+public-us-fema-declarations,Federal disaster declarations,"Declarations by county, 2000 to 2025"
+public-us-noaa-billions,Billion-dollar disasters by state,"Weather and climate disasters costing a billion dollars or more, 1980 to 2024"
+public-us-faa-boardings,Where America boards a plane,"Passenger boardings at each commercial service airport, 2025 (FAA)"
+public-us-nps-visits,Visits to the national parks,"Recreation visits to each National Park Service unit, 2025"
+osm-footprints,Every building in Paddington,"OpenStreetMap footprints: the terraces in long thin rows, coloured by footprint area"
+osm-city3d,Sydney’s city in 3D,"1,706 OpenStreetMap buildings at their mapped heights, on the Ink map"
+osm-walk,Five minutes’ walk from Light’s squares,"Along Adelaide’s OpenStreetMap streets and paths, from each of Colonel Light’s six city squares"
+osm-drive,An hour’s drive from the Royal Hobart Hospital,"OpenStreetMap roads at each kind of road’s usual speed, in 10 to 60 minute bands"
+osm-transit,An hour by public transport from Perth station,"A timetable built from OpenStreetMap’s train, bus and ferry routes (approximate), 8 to 9 am on a weekday, the median trip"
+osm-landcover,What covers the ground in North Terrace,"Roofs, car parks, parks, trees and the Torrens as OpenStreetMap maps them, for the heat what-if"
+osm-playgrounds,Play equipment in 3D,"Swings, slides and benches drawn from OpenStreetMap at Darling Quarter"
+lots-nsw,Terrace lots in Paddington,"NSW Cadastre lots, one click each: five-metre frontages, coloured by lot area"
+lots-vic,"Fitzroy, property by property","Vicmap Property parcels: Victorian terraces and laneways, coloured by area"
+parcels-sa,"SA parcel cadastre, as the app lists it","its card on the Built-in data page: the SA Government’s parcel service answered 503 all afternoon on 2 December 2026, when these pictures were made"
+parcels-qld,Red Hill lots,The Queensland cadastre: lots on plan on the ridges of Red Hill
+parcels-tas,Battery Point parcels,Tasmania’s cadastre from theLIST: the old lanes of Battery Point
+feed-dea-hotspots,Fire hotspots in the last four hours,A live feed read 2 December 2026 at 3:44 pm ACDT
+feed-firms-viirs-noaa20,Fire detections from NOAA-20,A live feed read 2 December 2026 at 3:44 pm ACDT
+feed-firms-viirs-noaa21,Fire detections from NOAA-21,A live feed read 2 December 2026 at 3:44 pm ACDT
+feed-firms-modis,Fire detections from MODIS,A live feed read 2 December 2026 at 3:44 pm ACDT
+feed-nsw-rfs-incidents,NSW RFS major incidents,A live feed read 2 December 2026 at 3:28 pm ACDT
+feed-qld-bushfires,Queensland’s current bushfires,A live feed read 2 December 2026 at 3:28 pm ACDT
+feed-qld-bushfires-cap,Queensland bushfire warnings,A live feed read 2 December 2026 at 3:28 pm ACDT
+feed-wa-warnings,Emergency WA warnings,A live feed read 2 December 2026 at 3:28 pm ACDT
+feed-wa-incidents,Emergency WA incidents,A live feed read 2 December 2026 at 3:28 pm ACDT
+gnaf,"Every address in Glenelg: 6,892","G-NAF address points, August 2026 release: brightest where many share one point, the flats along the foreshore"
+airports,Every international route from Australia,"OurAirports’ positions under routes from a table, on an Equal Earth map"
+world-land,"The world, drawn by hand","Natural Earth’s land under every world map picture, here in the hand-drawn look"
+codepacks,Design codes,"The packs a project is checked against, each rule with its clause and source"
+library,The Library in the showroom,"Furniture, fittings and equipment from the Library, laid out in the showroom example"
+plants,Plants in the Library,"1,322 plants with their sizes, habits and where they grow"
+pricebook,An estimate from the price book,Quantities taken off the model and priced from 416 Australian lines
+costfactors,Where the project is,Prices adjusted by the location factor for the region
+sun,Winter shadows over Adelaide,"The sun’s place for any date and time at the site: the city’s shadows at 9 am on 21 June, from the Adelaide winter sun showcase"
+roadrules,Out of Adelaide at 7 am,"Drive times from the GPO with one-way streets, turn bans, waits at the lights and TomTom’s morning rush hour slowdown for Adelaide"
+heat,If North Terrace’s car parks were 40% trees,"Indicative change in surface heat from the built-in what-if model, on OpenStreetMap’s land cover. Cells with no change left out"
+floodhazard,Flood hazard classes,"H1 to H6 from depth and velocity, Australian Rainfall and Runoff 2019"

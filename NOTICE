@@ -1,0 +1,105 @@
+Every data set built into Plotlay. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+POWER BI FILES (powerbi/)
+  Derived from ABS ASGS Edition 3 boundaries and ABS Estimated Resident Population and Data by Region, CC BY 4.0.
+  Please credit: "Based on ABS data, CC BY 4.0; exported by Plotlay (getplotlay.com)".
+
+THE LIST (data/)
+  Creative Commons Attribution 4.0 International (LICENSE). Please credit: "Plotlay (getplotlay.com), built-in data
+  list, 2 December 2026". The list describes data sets; the data sets themselves keep their own licences, below.
+
+PICTURES (visuals/)
+  Creative Commons Attribution 4.0 International. Keep with each picture the credit of the data set it shows (the
+  `credit` column of data/builtin-data.csv, repeated here). Pictures of OpenStreetMap data, and base maps drawn from
+  it, are Produced Works under the ODbL and must credit "(c) OpenStreetMap contributors".
+
+DATA SET CREDITS
+  Paper: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Quiet: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Blueprint: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Ink: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Survey: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Dusk: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Watercolour: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Ink poster: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Ink streets: © OpenStreetMap contributors (ODbL), tiles Protomaps
+  Satellite (Esri World Imagery): Imagery © Esri, Vantor, Earthstar Geographics, and the GIS User Community
+  Street (OpenStreetMap): © OpenStreetMap contributors
+  Light Gray (Esri): Esri, HERE, Garmin, © OpenStreetMap contributors, and the GIS User Community
+  Topo (OpenTopoMap): © OpenStreetMap contributors, SRTM | © OpenTopoMap (CC-BY-SA)
+  NSW aerial imagery: © Spatial Services, NSW Department of Customer Service (CC BY)
+  Geoscience Australia base map: © Commonwealth of Australia (Geoscience Australia) CC BY 4.0
+  US aerial (USDA NAIP): Imagery: USDA NAIP via USGS The National Map (public domain)
+  US aerial (USGS National Map): USDA, USGS The National Map: Orthoimagery (public domain)
+  US topo map (USGS National Map): USGS The National Map: US Topo, with Census TIGER/Line, NHD and GNIS data (public domain)
+  Washington DC aerial 2023 (8 cm): Orthophoto 2023 © District of Columbia, Open Data DC (CC BY 4.0)
+  Plotlay bare-earth terrain, Australia: © Commonwealth of Australia (Geoscience Australia) 5 m LiDAR DEM, CC BY 4.0, and other open terrain models, via © Mapterhorn (mapterhorn.com/attribution)
+  Mapterhorn bare-earth terrain, worldwide: © Mapterhorn (mapterhorn.com/attribution), from open terrain models
+  AWS Terrain Tiles, worldwide: AWS Terrain Tiles (Mapzen): SRTM and GMTED2010 courtesy of the U.S. Geological Survey; Australia © Commonwealth of Australia (Geoscience Australia)
+  Ground height, 30 m (Geoscience Australia DEM-S): © Commonwealth of Australia (Geoscience Australia), 1 second SRTM Digital Elevation Model (DEM-S), CC BY 4.0
+  DEA Land Cover (Landsat): © Commonwealth of Australia (Geoscience Australia), DEA Land Cover (Landsat) Collection 3, CC BY 4.0
+  Suburbs and localities, Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  Postcodes, Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  Local government areas (councils), Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  Statistical Areas Level 2 (SA2), Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  Statistical Areas Level 1 (SA1), Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  Statistical Areas Level 3 (SA3), Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  Statistical Areas Level 4 (SA4), Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  Greater capital city areas, Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  States and territories, Australia: Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.
+  States, United States: Source: U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000).
+  Counties, United States: Source: U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000).
+  Census tracts, United States: Source: U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000).
+  Estimated resident population: Based on ABS data: Regional population, Australian Bureau of Statistics, CC BY 4.0.
+  Population growth: births, deaths and migration: Based on ABS data: Regional population, components of change, Australian Bureau of Statistics, CC BY 4.0.
+  Income and advantage (Data by Region): Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.
+  Businesses (Data by Region): Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.
+  Building approvals and house sales (Data by Region): Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.
+  Unemployment, modelled (Data by Region): Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.
+  Housing: tenure and dwelling type (2021 Census): Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.
+  Travel to work (2021 Census): Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.
+  Education (2021 Census): Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.
+  Labour force (2021 Census): Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.
+  Disaster recovery funding activations (NEMA): NEMA DRFA activations, CC BY 2.5 AU
+  Population estimates: U.S. Census Bureau, Population Estimates Program, Vintage 2025
+  GDP by county and industry: U.S. Bureau of Economic Analysis, CAGDP2
+  Jobs and wages (QCEW): U.S. Bureau of Labor Statistics, QCEW
+  Health measures (CDC PLACES): Centers for Disease Control and Prevention, PLACES
+  ACS profile: poverty, education, commute, rent, age: U.S. Census Bureau, American Community Survey 2020-2024 5-year estimates
+  Metro and micro areas (CBSA): U.S. Census Bureau / OMB, CBSA delineations 2023
+  Disaster declarations (FEMA): FEMA OpenFEMA
+  Billion-dollar disasters (NOAA): NOAA NCEI billion-dollar disasters
+  Airport passenger boardings (FAA): FAA boardings CY2025
+  National park visits (NPS): NPS Visitor Use Statistics
+  Building footprints: © OpenStreetMap contributors, ODbL
+  Buildings and heights in 3D (city massing): © OpenStreetMap contributors, ODbL
+  Street and path network (walking): © OpenStreetMap contributors, ODbL
+  Road network (driving): © OpenStreetMap contributors, ODbL
+  Public transport routes (where no timetable is published): © OpenStreetMap contributors, ODbL
+  Land cover shapes: © OpenStreetMap contributors, ODbL
+  Play equipment, parks and pitches in 3D: © OpenStreetMap contributors, ODbL
+  NSW Cadastre lots: © State of New South Wales (Spatial Services), NSW Cadastre, CC BY 3.0 AU
+  Vicmap Property: © State of Victoria (DEECA), Vicmap Property, CC BY 4.0
+  SA parcel cadastre: From the SA Government parcel cadastre
+  Queensland cadastre: From the Queensland cadastre
+  Tasmanian cadastre (theLIST): From the Tasmanian cadastre (theLIST)
+  DEA Hotspots: © Commonwealth of Australia (Geoscience Australia), DEA Hotspots, CC BY 4.0
+  NASA FIRMS VIIRS NOAA-20: NASA FIRMS (Fire Information for Resource Management System), part of NASA’s Earth Science Data and Information System (ESDIS). NASA data, free to use.
+  NASA FIRMS VIIRS NOAA-21: NASA FIRMS (Fire Information for Resource Management System), part of NASA’s Earth Science Data and Information System (ESDIS). NASA data, free to use.
+  NASA FIRMS MODIS: NASA FIRMS (Fire Information for Resource Management System), part of NASA’s Earth Science Data and Information System (ESDIS). NASA data, free to use.
+  NSW RFS major incidents: © State of New South Wales (NSW Rural Fire Service). For current information go to www.rfs.nsw.gov.au. CC BY 4.0
+  Queensland current bushfires: © State of Queensland (Queensland Fire Department), current bushfire incidents, CC BY 4.0
+  Queensland bushfire warnings (CAP-AU): © State of Queensland (Queensland Fire Department), current bushfire incidents, CC BY 4.0
+  Emergency WA warnings: © Government of Western Australia (Department of Fire and Emergency Services)
+  Emergency WA incidents: © Government of Western Australia (Department of Fire and Emergency Services)
+  Australian addresses (G-NAF): Incorporates or developed using G-NAF © Geoscape Australia licensed by the Commonwealth of Australia under the Open Geo-coded National Address File (G-NAF) End User Licence Agreement.
+  The world’s airports (OurAirports): Airports: OurAirports (public domain)
+  Land of the world (Natural Earth): Land: Natural Earth
+  Design code packs: Reference only: check the current instrument
+  Australian price book: Indicative only
+  Cost levels and exchange rates: Exchange rates: European Central Bank via Frankfurter
+  Road rules and rush hour slowdowns: Rush hour: TomTom Traffic Index 2025
+  Land cover and surface heat (CSIRO): CSIRO (Meyers et al. 2020), Darwin
+  Flood hazard curves (Australian Rainfall and Runoff): Hazard classes: Australian Rainfall and Runoff 2019
+
+This is independent work using open data, not endorsed by any of the publishers named.

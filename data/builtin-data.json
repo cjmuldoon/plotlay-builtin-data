@@ -1,0 +1,2152 @@
+{
+ "as_at": "2026-12-02",
+ "total": 90,
+ "families": [
+  {
+   "id": "basemaps",
+   "name": "Base maps",
+   "about": "Maps and aerial photos to draw over, Plotlay’s own and open government ones",
+   "count": 19
+  },
+  {
+   "id": "terrain",
+   "name": "Terrain and land cover",
+   "about": "Ground heights for 3D, contours and value maps, and what covers the ground",
+   "count": 5
+  },
+  {
+   "id": "boundaries",
+   "name": "Official boundaries",
+   "about": "ABS statistical areas, suburbs, postcodes and councils; US states, counties and tracts",
+   "count": 12
+  },
+  {
+   "id": "publicdata",
+   "name": "Public data",
+   "about": "Population, income, housing, work, health and disasters, keyed to the boundaries",
+   "count": 21
+  },
+  {
+   "id": "osm",
+   "name": "OpenStreetMap on request",
+   "about": "Buildings and heights, streets, roads, transit routes, land cover and play equipment",
+   "count": 7
+  },
+  {
+   "id": "parcels",
+   "name": "Land parcels",
+   "about": "Title boundaries from the state cadastres",
+   "count": 5
+  },
+  {
+   "id": "feeds",
+   "name": "Live feeds",
+   "about": "Fire hotspots, incidents and warnings, read again on a timer",
+   "count": 9
+  },
+  {
+   "id": "places",
+   "name": "Places",
+   "about": "Australian addresses, the world’s airports and the land of the world",
+   "count": 3
+  },
+  {
+   "id": "reference",
+   "name": "Design and building reference",
+   "about": "Design codes, the Library, plants, prices, the sun and published models",
+   "count": 9
+  }
+ ],
+ "sets": [
+  {
+   "id": "basemap-light",
+   "family": "basemaps",
+   "name": "Paper",
+   "key": "light",
+   "about": "Pale paper map for drawing over. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Paper",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "The default for a new map. Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-quiet",
+   "family": "basemaps",
+   "name": "Quiet",
+   "key": "quiet",
+   "about": "Soft grey map that lets data stand out. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Quiet",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "The Data workspace’s Quiet tick makes it paler still. Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-blueprint",
+   "family": "basemaps",
+   "name": "Blueprint",
+   "key": "blueprint",
+   "about": "Navy sheet with pale linework. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Blueprint",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-ink",
+   "family": "basemaps",
+   "name": "Ink",
+   "key": "ink",
+   "about": "Dark map for dark mode and night. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Ink",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-survey",
+   "family": "basemaps",
+   "name": "Survey",
+   "key": "survey",
+   "about": "Fine black outlines, for plans and print. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Survey",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-dusk",
+   "family": "basemaps",
+   "name": "Dusk",
+   "key": "dusk",
+   "about": "Warm evening colours, heavy outlines, bold names. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Dusk",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-watercolour",
+   "family": "basemaps",
+   "name": "Watercolour",
+   "key": "watercolour",
+   "about": "Painted washes on cream paper, fine ink lines. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Watercolour",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Fewer names than the others. Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-ink-poster",
+   "family": "basemaps",
+   "name": "Ink poster",
+   "key": "ink-poster",
+   "about": "Dark ground with no labels, for one bright layer. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Ink poster",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Never any labels. Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-ink-streets",
+   "family": "basemaps",
+   "name": "Ink streets",
+   "key": "ink-streets",
+   "about": "Near-black ground, grey buildings, blue-grey roads, for moving dots. One of Plotlay’s own maps, drawn in the browser from the OpenStreetMap tiles Plotlay hosts itself, sharp to zoom 19.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors, Protomaps planet build, styled by Plotlay",
+   "licence": "ODbL 1.0",
+   "credit": "© OpenStreetMap contributors (ODbL), tiles Protomaps",
+   "open": "Base map, Plotlay maps, Ink streets",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Never any labels. Fine in exports and prints with the credit. Shapes traced over it are derived from OpenStreetMap (ODbL share-alike). Needs WebGL; without it the map falls back to Esri Light Gray."
+  },
+  {
+   "id": "basemap-sat",
+   "family": "basemaps",
+   "name": "Satellite (Esri World Imagery)",
+   "key": "sat",
+   "about": "Aerial and satellite photos of the whole world, sharpest in cities.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "Esri, Vantor, Earthstar Geographics and the GIS User Community",
+   "licence": "Esri terms (evaluation without a key)",
+   "credit": "Imagery © Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+   "open": "Base map, Free, Satellite",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service; photo dates vary by place",
+   "limits": "Esri’s terms expect a free ArcGIS key for production use (Settings, Map providers). Shapes traced over it are not free of doubt."
+  },
+  {
+   "id": "basemap-osm",
+   "family": "basemaps",
+   "name": "Street (OpenStreetMap)",
+   "key": "osm",
+   "about": "OpenStreetMap’s own street map, the standard OpenStreetMap look.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap Foundation tile server",
+   "licence": "ODbL 1.0 (data), tile usage policy",
+   "credit": "© OpenStreetMap contributors",
+   "open": "Base map, Free, Street",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service, updated within minutes of edits",
+   "limits": "For light use: heavy or commercial traffic must use a tile provider under OpenStreetMap’s tile policy. Plotlay’s own maps are the better choice."
+  },
+  {
+   "id": "basemap-light-esri",
+   "family": "basemaps",
+   "name": "Light Gray (Esri)",
+   "key": "light-esri",
+   "about": "Esri’s pale grey canvas, and the map Plotlay’s own maps fall back to.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "Esri, HERE, Garmin, OpenStreetMap contributors",
+   "licence": "Esri terms (evaluation without a key)",
+   "credit": "Esri, HERE, Garmin, © OpenStreetMap contributors, and the GIS User Community",
+   "open": "Base map, Free, Light Gray (Esri)",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service",
+   "limits": "Cached to zoom 16; closer in, zoom 16 is stretched. Esri’s terms expect a key for production use."
+  },
+  {
+   "id": "basemap-topo",
+   "family": "basemaps",
+   "name": "Topo (OpenTopoMap)",
+   "key": "topo",
+   "about": "Hills, contours and tracks, hillshaded, in the style of a printed topographic map.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenTopoMap, from OpenStreetMap and SRTM",
+   "licence": "CC BY-SA (tiles), ODbL (data)",
+   "credit": "© OpenStreetMap contributors, SRTM | © OpenTopoMap (CC-BY-SA)",
+   "open": "Base map, Free, Topo",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service",
+   "limits": "To zoom 17. The tiles are CC BY-SA: a picture made from them shares alike."
+  },
+  {
+   "id": "basemap-nsw-imagery",
+   "family": "basemaps",
+   "name": "NSW aerial imagery",
+   "key": "nsw-imagery",
+   "about": "NSW Spatial Services’ aerial photos, to about 10 cm a pixel in towns.",
+   "coverage": "New South Wales",
+   "countries": [
+    "AU"
+   ],
+   "source": "Spatial Services, NSW Department of Customer Service",
+   "licence": "CC BY 3.0 AU",
+   "credit": "© Spatial Services, NSW Department of Customer Service (CC BY)",
+   "open": "Base map, Government (AU), NSW aerial imagery",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service; the latest capture for each area",
+   "limits": "NSW only. Fine to export and to trace over; can be kept offline."
+  },
+  {
+   "id": "basemap-ga-basemap",
+   "family": "basemaps",
+   "name": "Geoscience Australia base map",
+   "key": "ga-basemap",
+   "about": "The national topographic base map: roads, rivers, towns and relief.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Geoscience Australia, National Base Map",
+   "licence": "CC BY 4.0",
+   "credit": "© Commonwealth of Australia (Geoscience Australia) CC BY 4.0",
+   "open": "Base map, Government (AU), Geoscience Australia base map",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service",
+   "limits": "Cached to zoom 16; closer in, zoom 16 is stretched. Fine to export and to trace over."
+  },
+  {
+   "id": "basemap-us-naip",
+   "family": "basemaps",
+   "name": "US aerial (USDA NAIP)",
+   "key": "us-naip",
+   "about": "The National Agriculture Imagery Program’s aerial photos, about 60 cm a pixel.",
+   "coverage": "The contiguous United States",
+   "countries": [
+    "US"
+   ],
+   "source": "USDA NAIP through USGS The National Map",
+   "licence": "Public domain",
+   "credit": "Imagery: USDA NAIP via USGS The National Map (public domain)",
+   "open": "Base map, Government (US), US aerial (USDA NAIP)",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service; each state’s latest NAIP year",
+   "limits": "Contiguous US only (no Alaska or Hawaii)."
+  },
+  {
+   "id": "basemap-usgs-imagery",
+   "family": "basemaps",
+   "name": "US aerial (USGS National Map)",
+   "key": "usgs-imagery",
+   "about": "The National Map’s orthoimagery for every state and territory.",
+   "coverage": "The United States and territories",
+   "countries": [
+    "US"
+   ],
+   "source": "USDA and USGS The National Map",
+   "licence": "Public domain",
+   "credit": "USDA, USGS The National Map: Orthoimagery (public domain)",
+   "open": "Base map, Government (US), US aerial (USGS National Map)",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service",
+   "limits": "Cached to zoom 16; NAIP is sharper in the contiguous US."
+  },
+  {
+   "id": "basemap-usgs-topo",
+   "family": "basemaps",
+   "name": "US topo map (USGS National Map)",
+   "key": "usgs-topo",
+   "about": "US Topo: contours, roads, water and names, the modern USGS quad.",
+   "coverage": "The United States and territories",
+   "countries": [
+    "US"
+   ],
+   "source": "USGS The National Map, with Census TIGER/Line, NHD and GNIS",
+   "licence": "Public domain",
+   "credit": "USGS The National Map: US Topo, with Census TIGER/Line, NHD and GNIS data (public domain)",
+   "open": "Base map, Government (US), US topo map",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "Live service",
+   "limits": "Cached to zoom 16."
+  },
+  {
+   "id": "basemap-dc-ortho",
+   "family": "basemaps",
+   "name": "Washington DC aerial 2023 (8 cm)",
+   "key": "dc-ortho",
+   "about": "The District of Columbia’s 2023 orthophoto at 8 cm a pixel: road markings and roof plant read clearly.",
+   "coverage": "District of Columbia",
+   "countries": [
+    "US"
+   ],
+   "source": "District of Columbia, Open Data DC",
+   "licence": "CC BY 4.0",
+   "credit": "Orthophoto 2023 © District of Columbia, Open Data DC (CC BY 4.0)",
+   "open": "Base map, Government (US), Washington DC aerial 2023",
+   "tools": [
+    "set_basemap"
+   ],
+   "version": "2023 capture",
+   "limits": "District of Columbia only."
+  },
+  {
+   "id": "terrain-own",
+   "family": "terrain",
+   "name": "Plotlay bare-earth terrain, Australia",
+   "key": "own",
+   "about": "Ground heights with buildings and trees taken out, from Geoscience Australia’s 5 m LiDAR and Tasmania’s 2 m DEM, in 512 px tiles to zoom 14 (about 4 m a pixel). Plotlay keeps its own copy on R2.",
+   "coverage": "Australia, where LiDAR has been flown (most towns and cities); 30 m elsewhere",
+   "countries": [
+    "AU"
+   ],
+   "source": "Mapterhorn 0.0.13, from Geoscience Australia 5 m LiDAR DEM and The LIST 2 m DEM, hosted by Plotlay",
+   "licence": "CC BY 4.0 (GA), CC BY 3.0 AU (Tasmania)",
+   "credit": "© Commonwealth of Australia (Geoscience Australia) 5 m LiDAR DEM, CC BY 4.0, and other open terrain models, via © Mapterhorn (mapterhorn.com/attribution)",
+   "open": "3D view (the ground follows the terrain on its own); Contours in the plan",
+   "tools": [
+    "set_ground_3d",
+    "place_in_3d",
+    "export_city"
+   ],
+   "version": "Copied 8 Nov 2026 (27 regional archives, 37.9 GB)",
+   "limits": "Outside the LiDAR the heights are 30 m Copernicus data and the 3D view falls back to the AWS tiles. LiDAR years differ from place to place."
+  },
+  {
+   "id": "terrain-bare",
+   "family": "terrain",
+   "name": "Mapterhorn bare-earth terrain, worldwide",
+   "key": "bare",
+   "about": "The same bare-earth tiles for the rest of the world: each country’s own open LiDAR where it has published some (the USGS 3D Elevation Program in the US), Copernicus GLO-30 elsewhere.",
+   "coverage": "The whole world (LiDAR detail where published)",
+   "countries": [
+    "World"
+   ],
+   "source": "Mapterhorn, from national open terrain models",
+   "licence": "Open data; each source keeps its own licence",
+   "credit": "© Mapterhorn (mapterhorn.com/attribution), from open terrain models",
+   "open": "3D view",
+   "tools": [
+    "set_ground_3d",
+    "place_in_3d"
+   ],
+   "version": "Live service",
+   "limits": "Run by volunteers with no service promise. Zoom 14 only where LiDAR exists."
+  },
+  {
+   "id": "terrain-surface",
+   "family": "terrain",
+   "name": "AWS Terrain Tiles, worldwide",
+   "key": "surface",
+   "about": "About 30 m satellite heights (SRTM and GMTED2010, with Geoscience Australia data in Australia): the fallback where there is no bare earth, and the connector’s heights.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "Mapzen Terrain Tiles on AWS Open Data",
+   "licence": "Public domain and CC BY 4.0",
+   "credit": "AWS Terrain Tiles (Mapzen): SRTM and GMTED2010 courtesy of the U.S. Geological Survey; Australia © Commonwealth of Australia (Geoscience Australia)",
+   "open": "3D view (fallback); Value maps, Ground heights",
+   "tools": [
+    "add_raster",
+    "export_city"
+   ],
+   "version": "Static archive (Mapzen build, no longer updated)",
+   "limits": "A surface model: in a city centre it carries rooftops and tree tops, 20 to 50 m above the street."
+  },
+  {
+   "id": "raster-ga-dem-s",
+   "family": "terrain",
+   "name": "Ground height, 30 m (Geoscience Australia DEM-S)",
+   "key": "ga-dem-s",
+   "about": "The 1 second smoothed elevation model from the Shuttle Radar Topography Mission, with trees and noise taken out, read by range as a Cloud Optimized GeoTIFF: only the part in view is fetched.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Geoscience Australia, 1 second SRTM DEM-S (on DEA)",
+   "licence": "CC BY 4.0",
+   "credit": "© Commonwealth of Australia (Geoscience Australia), 1 second SRTM Digital Elevation Model (DEM-S), CC BY 4.0",
+   "open": "Data layers, Value maps, Australia’s ground heights, 30 m",
+   "tools": [
+    "add_raster",
+    "sample_raster",
+    "style_raster"
+   ],
+   "version": "2011 release",
+   "limits": "About 30 m cells: right for a valley or a district, too coarse for a house lot."
+  },
+  {
+   "id": "landcover-dea",
+   "family": "terrain",
+   "name": "DEA Land Cover (Landsat)",
+   "key": "dea-l4",
+   "about": "What covers the ground each year from Landsat, 25 to 30 m: forest, woodland, scrub, grass, farmland, bare ground, built up, wetland and water. Plotlay reads level 4 for any box through Geoscience Australia’s web service.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Geoscience Australia, Digital Earth Australia Land Cover Collection 3",
+   "licence": "CC BY 4.0",
+   "credit": "© Commonwealth of Australia (Geoscience Australia), DEA Land Cover (Landsat) Collection 3, CC BY 4.0",
+   "open": "Data layers, a hex grid, Analyse, Land cover",
+   "tools": [
+    "hex_land_cover"
+   ],
+   "version": "Calendar years 1988 to 2025",
+   "limits": "Landsat pixels: a street tree or a small park is too small to see. Level 3 and ESA WorldCover codes are read from a file you bring."
+  },
+  {
+   "id": "boundaries-au-sal",
+   "family": "boundaries",
+   "name": "Suburbs and localities, Australia",
+   "key": "au-asgs3-sal",
+   "about": "Every gazetted suburb and locality, keyed by its SAL code. 15,334 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 15334,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-poa",
+   "family": "boundaries",
+   "name": "Postcodes, Australia",
+   "key": "au-asgs3-poa",
+   "about": "Postal areas built from mesh blocks: close to, but not the same as, Australia Post’s delivery areas. 2,641 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 2641,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-lga",
+   "family": "boundaries",
+   "name": "Local government areas (councils), Australia",
+   "key": "au-asgs3-lga",
+   "about": "Council areas as at 2021, keyed by LGA code. 547 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 547,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-sa2",
+   "family": "boundaries",
+   "name": "Statistical Areas Level 2 (SA2), Australia",
+   "key": "au-asgs3-sa2",
+   "about": "The ABS’s suburb-sized areas of 3,000 to 25,000 people, the level most ABS data is published at. 2,454 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 2454,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-sa1",
+   "family": "boundaries",
+   "name": "Statistical Areas Level 1 (SA1), Australia",
+   "key": "au-asgs3-sa1",
+   "about": "The smallest areas the Census is released for, about 400 people each: a few streets in a city. 61,811 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 61811,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Too many for all of Australia at once: load them for the view, a drawn area or a named council or SA4. Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-sa3",
+   "family": "boundaries",
+   "name": "Statistical Areas Level 3 (SA3), Australia",
+   "key": "au-asgs3-sa3",
+   "about": "Groups of SA2s of 30,000 to 130,000 people, about a council’s size. 340 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 340,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-sa4",
+   "family": "boundaries",
+   "name": "Statistical Areas Level 4 (SA4), Australia",
+   "key": "au-asgs3-sa4",
+   "about": "The labour market regions: 100,000 to 500,000 people, or a large slice of the bush. 89 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 89,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-gccsa",
+   "family": "boundaries",
+   "name": "Greater capital city areas, Australia",
+   "key": "au-asgs3-gccsa",
+   "about": "Each capital’s labour market and the rest of its state. 16 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 16,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-au-ste",
+   "family": "boundaries",
+   "name": "States and territories, Australia",
+   "key": "au-asgs3-ste",
+   "about": "The eight states and territories and Other Territories. 9 areas, each with its code, name, state and official area.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "areas": 9,
+   "source": "Australian Bureau of Statistics, ASGS Edition 3 (2021)",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: ASGS Edition 3 boundaries, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 4.0. Simplified and converted by Plotlay.",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "ASGS Edition 3, July 2021 (the 2021 Census is keyed by it)",
+   "limits": "Edition 4 (2026) is held back: its files are marked CC BY-SA 4.0. Mesh blocks are not offered (374,000, no names)."
+  },
+  {
+   "id": "boundaries-us-state",
+   "family": "boundaries",
+   "name": "States, United States",
+   "key": "us-cb2025-state",
+   "about": "The 50 states, DC and the territories. 56 areas, each with its GEOID, name, state and land and water area.",
+   "coverage": "The United States and territories",
+   "countries": [
+    "US"
+   ],
+   "areas": 56,
+   "source": "U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000)",
+   "licence": "Public domain",
+   "credit": "Source: U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000).",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "2025 cartographic boundaries",
+   "limits": "Generalised at 1:500,000 for maps, not for legal lines. ZIP code areas are not in yet."
+  },
+  {
+   "id": "boundaries-us-county",
+   "family": "boundaries",
+   "name": "Counties, United States",
+   "key": "us-cb2025-county",
+   "about": "Counties and county equivalents, keyed by their five-digit FIPS code. 3,235 areas, each with its GEOID, name, state and land and water area.",
+   "coverage": "The United States and territories",
+   "countries": [
+    "US"
+   ],
+   "areas": 3235,
+   "source": "U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000)",
+   "licence": "Public domain",
+   "credit": "Source: U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000).",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "2025 cartographic boundaries",
+   "limits": "Generalised at 1:500,000 for maps, not for legal lines. ZIP code areas are not in yet."
+  },
+  {
+   "id": "boundaries-us-tract",
+   "family": "boundaries",
+   "name": "Census tracts, United States",
+   "key": "us-cb2025-tract",
+   "about": "About 4,000 people each, the level the American Community Survey is mapped at. 85,184 areas, each with its GEOID, name, state and land and water area.",
+   "coverage": "The United States and territories",
+   "countries": [
+    "US"
+   ],
+   "areas": 85184,
+   "source": "U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000)",
+   "licence": "Public domain",
+   "credit": "Source: U.S. Census Bureau, 2025 Cartographic Boundary Files (1:500,000).",
+   "open": "Data layers, Use official boundaries",
+   "tools": [
+    "use_boundaries",
+    "match_areas"
+   ],
+   "version": "2025 cartographic boundaries",
+   "limits": "Too many for the whole country at once: load them for the view, a state or a county. Generalised at 1:500,000 for maps, not for legal lines. ZIP code areas are not in yet."
+  },
+  {
+   "id": "public-au-abs-erp",
+   "family": "publicdata",
+   "name": "Estimated resident population",
+   "key": "au-abs-erp",
+   "about": "People living in each area at 30 June each year, the ABS’s official population, with density.",
+   "levels": [
+    "sa2",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste",
+    "lga"
+   ],
+   "years": [
+    2001,
+    2025
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS Regional population",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: Regional population, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2001 to 2025, built 28 Nov 2026",
+   "limits": "By SA2, SA3, SA4, capital city areas, states, LGAs."
+  },
+  {
+   "id": "public-au-abs-growth",
+   "family": "publicdata",
+   "name": "Population growth: births, deaths and migration",
+   "key": "au-abs-growth",
+   "about": "What made each area grow or shrink each year: natural increase, internal and overseas migration.",
+   "levels": [
+    "sa2",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste",
+    "lga"
+   ],
+   "years": [
+    2022,
+    2025
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS Regional population, components",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: Regional population, components of change, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2022 to 2025, built 28 Nov 2026",
+   "limits": "By SA2, SA3, SA4, capital city areas, states, LGAs."
+  },
+  {
+   "id": "public-au-abs-income",
+   "family": "publicdata",
+   "name": "Income and advantage (Data by Region)",
+   "key": "au-abs-income",
+   "about": "Median employee and total income, and the income share of the top earners.",
+   "levels": [
+    "sa2",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste",
+    "lga"
+   ],
+   "years": [
+    2019,
+    2023
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS Data by Region",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2019 to 2023, built 28 Nov 2026",
+   "limits": "By SA2, SA3, SA4, capital city areas, states, LGAs."
+  },
+  {
+   "id": "public-au-abs-business",
+   "family": "publicdata",
+   "name": "Businesses (Data by Region)",
+   "key": "au-abs-business",
+   "about": "Businesses counted by size and by entries and exits.",
+   "levels": [
+    "sa2",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste",
+    "lga"
+   ],
+   "years": [
+    2021,
+    2025
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS Data by Region",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2021 to 2025, built 28 Nov 2026",
+   "limits": "By SA2, SA3, SA4, capital city areas, states, LGAs."
+  },
+  {
+   "id": "public-au-abs-building",
+   "family": "publicdata",
+   "name": "Building approvals and house sales (Data by Region)",
+   "key": "au-abs-building",
+   "about": "New houses and other dwellings approved, their value, and house sales with median prices.",
+   "levels": [
+    "sa2",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste",
+    "lga"
+   ],
+   "years": [
+    2020,
+    2025
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS Data by Region",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2020 to 2025, built 28 Nov 2026",
+   "limits": "By SA2, SA3, SA4, capital city areas, states, LGAs."
+  },
+  {
+   "id": "public-au-abs-labour",
+   "family": "publicdata",
+   "name": "Unemployment, modelled (Data by Region)",
+   "key": "au-abs-labour",
+   "about": "Modelled unemployment rate and labour force.",
+   "levels": [
+    "sa4",
+    "gccsa",
+    "ste"
+   ],
+   "years": [
+    2020,
+    2025
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS Data by Region",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: Data by Region, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2020 to 2025, built 28 Nov 2026",
+   "limits": "By SA4 and up only: the ABS publishes no SA2 or LGA figures."
+  },
+  {
+   "id": "public-au-census2021-housing",
+   "family": "publicdata",
+   "name": "Housing: tenure and dwelling type (2021 Census)",
+   "key": "au-census2021-housing",
+   "about": "Owned, mortgaged and rented homes; houses, townhouses and flats; median rent and repayments.",
+   "levels": [
+    "sa2",
+    "lga",
+    "sal",
+    "poa",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste"
+   ],
+   "years": [
+    2021,
+    2021
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS 2021 Census",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2021, built 28 Nov 2026",
+   "limits": "By SA2, LGAs, suburbs, postcodes, SA3, SA4, capital city areas, states."
+  },
+  {
+   "id": "public-au-census2021-travel",
+   "family": "publicdata",
+   "name": "Travel to work (2021 Census)",
+   "key": "au-census2021-travel",
+   "about": "How people got to work on Census day: car, train, bus, tram, bike, on foot, or at home.",
+   "levels": [
+    "sa2",
+    "lga",
+    "sal",
+    "poa",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste"
+   ],
+   "years": [
+    2021,
+    2021
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS 2021 Census",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2021, built 28 Nov 2026",
+   "limits": "Census day 2021 fell in Sydney’s and Melbourne’s lockdowns: working at home reads high there."
+  },
+  {
+   "id": "public-au-census2021-education",
+   "family": "publicdata",
+   "name": "Education (2021 Census)",
+   "key": "au-census2021-education",
+   "about": "Highest qualification and people studying.",
+   "levels": [
+    "sa2",
+    "lga",
+    "sal",
+    "poa",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste"
+   ],
+   "years": [
+    2021,
+    2021
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS 2021 Census",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2021, built 28 Nov 2026",
+   "limits": "By SA2, LGAs, suburbs, postcodes, SA3, SA4, capital city areas, states."
+  },
+  {
+   "id": "public-au-census2021-work",
+   "family": "publicdata",
+   "name": "Labour force (2021 Census)",
+   "key": "au-census2021-work",
+   "about": "Employment, unemployment, participation and hours worked.",
+   "levels": [
+    "sa2",
+    "lga",
+    "sal",
+    "poa",
+    "sa3",
+    "sa4",
+    "gccsa",
+    "ste"
+   ],
+   "years": [
+    2021,
+    2021
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "ABS 2021 Census",
+   "licence": "CC BY 4.0",
+   "credit": "Based on ABS data: 2021 Census of Population and Housing, General Community Profile, Australian Bureau of Statistics, CC BY 4.0.",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2021, built 28 Nov 2026",
+   "limits": "By SA2, LGAs, suburbs, postcodes, SA3, SA4, capital city areas, states."
+  },
+  {
+   "id": "public-au-nema-drfa",
+   "family": "publicdata",
+   "name": "Disaster recovery funding activations (NEMA)",
+   "key": "au-nema-drfa",
+   "about": "Each time Commonwealth and state disaster recovery funding was switched on for a council or suburb, by event and year.",
+   "levels": [
+    "lga",
+    "sal"
+   ],
+   "years": [
+    2017,
+    2026
+   ],
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "National Emergency Management Agency",
+   "licence": "CC BY 2.5 AU",
+   "credit": "NEMA DRFA activations, CC BY 2.5 AU",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2017 to 2026, built 28 Nov 2026",
+   "limits": "By LGAs, suburbs."
+  },
+  {
+   "id": "public-us-pep-population",
+   "family": "publicdata",
+   "name": "Population estimates",
+   "key": "us-pep-population",
+   "about": "The Census Bureau’s yearly population estimates and change.",
+   "levels": [
+    "county",
+    "state"
+   ],
+   "years": [
+    2010,
+    2025
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "U.S. Census Bureau PEP V2025",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "U.S. Census Bureau, Population Estimates Program, Vintage 2025",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2010 to 2025, built 28 Nov 2026",
+   "limits": "By counties, states."
+  },
+  {
+   "id": "public-us-bea-gdp",
+   "family": "publicdata",
+   "name": "GDP by county and industry",
+   "key": "us-bea-gdp",
+   "about": "Real GDP by county and by industry, chained dollars.",
+   "levels": [
+    "county",
+    "state"
+   ],
+   "years": [
+    2001,
+    2024
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "U.S. Bureau of Economic Analysis CAGDP2",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "U.S. Bureau of Economic Analysis, CAGDP2",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2001 to 2024, built 28 Nov 2026",
+   "limits": "By counties, states."
+  },
+  {
+   "id": "public-us-bls-qcew",
+   "family": "publicdata",
+   "name": "Jobs and wages (QCEW)",
+   "key": "us-bls-qcew",
+   "about": "Jobs, establishments and average annual pay from the Quarterly Census of Employment and Wages.",
+   "levels": [
+    "county",
+    "state"
+   ],
+   "years": [
+    2015,
+    2025
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "U.S. Bureau of Labor Statistics QCEW",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "U.S. Bureau of Labor Statistics, QCEW",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2015 to 2025, built 28 Nov 2026",
+   "limits": "By counties, states."
+  },
+  {
+   "id": "public-us-cdc-places",
+   "family": "publicdata",
+   "name": "Health measures (CDC PLACES)",
+   "key": "us-cdc-places",
+   "about": "Modelled shares of adults with obesity, diabetes, asthma, no health insurance and more.",
+   "levels": [
+    "county"
+   ],
+   "years": [
+    2023,
+    2023
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "CDC PLACES",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "Centers for Disease Control and Prevention, PLACES",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2023, built 28 Nov 2026",
+   "limits": "By county. Modelled estimates, not counts."
+  },
+  {
+   "id": "public-us-acs-profile",
+   "family": "publicdata",
+   "name": "ACS profile: poverty, education, commute, rent, age",
+   "key": "us-acs-profile",
+   "about": "American Community Survey 2020 to 2024 five-year estimates: poverty, degrees, commute, rent, home value, age.",
+   "levels": [
+    "county",
+    "tract",
+    "state"
+   ],
+   "years": [
+    2024,
+    2024
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "U.S. Census Bureau ACS 2020-2024",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "U.S. Census Bureau, American Community Survey 2020-2024 5-year estimates",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2024, built 28 Nov 2026",
+   "limits": "By county, tract and state. Survey estimates carry margins of error, wide in small tracts."
+  },
+  {
+   "id": "public-us-cbsa",
+   "family": "publicdata",
+   "name": "Metro and micro areas (CBSA)",
+   "key": "us-cbsa",
+   "about": "Which metro or micro area each county belongs to, so counties add up by metro.",
+   "levels": [
+    "county"
+   ],
+   "years": [
+    2023,
+    2023
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "U.S. Census Bureau / OMB CBSA 2023",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "U.S. Census Bureau / OMB, CBSA delineations 2023",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2023, built 28 Nov 2026",
+   "limits": "By county, with a rollup to metro and micro areas."
+  },
+  {
+   "id": "public-us-fema-declarations",
+   "family": "publicdata",
+   "name": "Disaster declarations (FEMA)",
+   "key": "us-fema-declarations",
+   "about": "Federal disaster declarations by county and year: fires, floods, storms, hurricanes.",
+   "levels": [
+    "county",
+    "state"
+   ],
+   "years": [
+    2000,
+    2025
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "FEMA OpenFEMA",
+   "licence": "OpenFEMA terms (cite FEMA, no endorsement)",
+   "credit": "FEMA OpenFEMA",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2000 to 2025, built 28 Nov 2026",
+   "limits": "By counties, states."
+  },
+  {
+   "id": "public-us-noaa-billions",
+   "family": "publicdata",
+   "name": "Billion-dollar disasters (NOAA)",
+   "key": "us-noaa-billions",
+   "about": "Weather and climate disasters that cost a billion dollars or more, by state and year.",
+   "levels": [
+    "state"
+   ],
+   "years": [
+    1980,
+    2024
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "NOAA NCEI",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "NOAA NCEI billion-dollar disasters",
+   "open": "Data layers, Add public data (or Analysis, Add a table)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "1980 to 2024, built 28 Nov 2026",
+   "limits": "By state. Final release: NOAA stopped updating it in 2025."
+  },
+  {
+   "id": "public-us-faa-boardings",
+   "family": "publicdata",
+   "name": "Airport passenger boardings (FAA)",
+   "key": "us-faa-boardings",
+   "about": "Passengers boarding at each commercial airport each year.",
+   "levels": [
+    "points"
+   ],
+   "years": [
+    2024,
+    2025
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "Federal Aviation Administration",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "FAA boardings CY2025",
+   "open": "Data layers, Add public data (a layer of points)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2024 to 2025, built 28 Nov 2026",
+   "limits": "Points, one per airport."
+  },
+  {
+   "id": "public-us-nps-visits",
+   "family": "publicdata",
+   "name": "National park visits (NPS)",
+   "key": "us-nps-visits",
+   "about": "Recreation visits to each national park unit each year.",
+   "levels": [
+    "points"
+   ],
+   "years": [
+    2015,
+    2025
+   ],
+   "coverage": "The United States",
+   "countries": [
+    "US"
+   ],
+   "source": "National Park Service Visitor Use Statistics",
+   "licence": "Public domain (U.S. Government work)",
+   "credit": "NPS Visitor Use Statistics",
+   "open": "Data layers, Add public data (a layer of points)",
+   "tools": [
+    "list_public_data",
+    "add_public_data"
+   ],
+   "version": "2015 to 2025, built 28 Nov 2026",
+   "limits": "Points, one per park unit."
+  },
+  {
+   "id": "osm-footprints",
+   "family": "osm",
+   "name": "Building footprints",
+   "about": "The outline of any building, one click at a time or every building in a small box, as keyed shapes you can link a table to.",
+   "coverage": "The whole world, as well as each place is mapped",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0 (share-alike)",
+   "credit": "© OpenStreetMap contributors, ODbL",
+   "open": "Data layers, Click buildings",
+   "tools": [
+    "add_osm_footprints"
+   ],
+   "version": "Live: OpenStreetMap through the Overpass API when used",
+   "limits": "Where OpenStreetMap has no outline, draw it. A layer from it is ODbL: exports carry the credit and can leave those shapes out."
+  },
+  {
+   "id": "osm-city3d",
+   "family": "osm",
+   "name": "Buildings and heights in 3D (city massing)",
+   "about": "Every building within 250 m to 2 km of the site at its height, with streets, water and parks on the ground: OpenStreetMap’s height, or its levels at 3 m each, or an estimate by kind and size, flagged.",
+   "coverage": "The whole world, as well as each place is mapped",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0 (share-alike)",
+   "credit": "© OpenStreetMap contributors, ODbL",
+   "open": "3D view, City",
+   "tools": [
+    "set_city_3d",
+    "place_in_3d",
+    "export_city",
+    "tabletop_city"
+   ],
+   "version": "OpenStreetMap planet of 12 Nov 2026 (Protomaps build 4.15)",
+   "limits": "Many buildings have no height in OpenStreetMap; the 3D view says how many are estimated."
+  },
+  {
+   "id": "osm-walk",
+   "family": "osm",
+   "name": "Street and path network (walking)",
+   "about": "The walkable streets and paths, for how far people get on foot in a few minutes from any point.",
+   "coverage": "The whole world, as well as each place is mapped",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0 (share-alike)",
+   "credit": "© OpenStreetMap contributors, ODbL",
+   "open": "Data layers, Analyse, How far on foot",
+   "tools": [
+    "walking_catchments"
+   ],
+   "version": "Live: OpenStreetMap through the Overpass API when used",
+   "limits": "Footpaths are mapped unevenly: count streets only for a fair comparison between cities."
+  },
+  {
+   "id": "osm-drive",
+   "family": "osm",
+   "name": "Road network (driving)",
+   "about": "The road network with each kind of road’s usual speed, for drive times and quickest routes.",
+   "coverage": "The whole world, as well as each place is mapped",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0 (share-alike)",
+   "credit": "© OpenStreetMap contributors, ODbL",
+   "open": "Data layers, Analyse, How long by car",
+   "tools": [
+    "drive_times",
+    "drive_routes"
+   ],
+   "version": "Live: OpenStreetMap through the Overpass API when used",
+   "limits": "Usual speeds by road kind, not traffic: no congestion is modelled."
+  },
+  {
+   "id": "osm-transit",
+   "family": "osm",
+   "name": "Public transport routes (where no timetable is published)",
+   "about": "Bus, tram, train and ferry routes with their stops in order, made into an approximate timetable for travel times in a city with no GTFS feed.",
+   "coverage": "The whole world, as well as each place is mapped",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0 (share-alike)",
+   "credit": "© OpenStreetMap contributors, ODbL",
+   "open": "Public transport, Build from OpenStreetMap (approximate)",
+   "tools": [
+    "transit_times"
+   ],
+   "version": "Live: OpenStreetMap through the Overpass API when used",
+   "limits": "Always approximate: OpenStreetMap maps where lines run and stop, not when. Everything assumed is listed with the answer."
+  },
+  {
+   "id": "osm-landcover",
+   "family": "osm",
+   "name": "Land cover shapes",
+   "about": "Car parks, roofs, trees, grass, water and bare ground in a box up to 2 km across, for the surface heat what-if.",
+   "coverage": "The whole world, as well as each place is mapped",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0 (share-alike)",
+   "credit": "© OpenStreetMap contributors, ODbL",
+   "open": "Data layers, What if the ground changed?",
+   "tools": [
+    "land_cover_from_osm",
+    "cover_what_if"
+   ],
+   "version": "Live: OpenStreetMap through the Overpass API when used",
+   "limits": "Private gardens and street trees are mostly not mapped as areas."
+  },
+  {
+   "id": "osm-playgrounds",
+   "family": "osm",
+   "name": "Play equipment, parks and pitches in 3D",
+   "about": "Swings, slides, climbing frames, sandpits, benches, picnic tables and goals at the ends of pitches, drawn from the Library’s own 3D pieces where OpenStreetMap maps them.",
+   "coverage": "The whole world, as well as each place is mapped",
+   "countries": [
+    "World"
+   ],
+   "source": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0 (share-alike)",
+   "credit": "© OpenStreetMap contributors, ODbL",
+   "open": "3D view, City (Playgrounds ticked); Place in 3D, Playgrounds",
+   "tools": [
+    "set_city_3d"
+   ],
+   "version": "Live: OpenStreetMap through the Overpass API when used",
+   "limits": "Only what has been mapped piece by piece; many playgrounds are a single outline."
+  },
+  {
+   "id": "lots-nsw",
+   "family": "parcels",
+   "name": "NSW Cadastre lots",
+   "key": "cadastre_nsw",
+   "about": "Every lot and plan in New South Wales, picked one click at a time; lots picked one after another merge into one shape.",
+   "coverage": "New South Wales",
+   "countries": [
+    "AU"
+   ],
+   "source": "NSW Spatial Services, NSW_Cadastre map service",
+   "licence": "CC BY 3.0 AU",
+   "credit": "© State of New South Wales (Spatial Services), NSW Cadastre, CC BY 3.0 AU",
+   "open": "Data layers, Click land lots",
+   "tools": [
+    "add_land_lots"
+   ],
+   "version": "Live: read from the source when used",
+   "limits": "The NSW service can take several seconds a lot. A cadastre is not a survey: where a contract needs a licensed surveyor, their sign-off is what counts."
+  },
+  {
+   "id": "lots-vic",
+   "family": "parcels",
+   "name": "Vicmap Property",
+   "key": "cadastre_vic",
+   "about": "Victorian property parcels, by click for a data layer and under the house for a site boundary.",
+   "coverage": "Victoria",
+   "countries": [
+    "AU"
+   ],
+   "source": "Victorian Department of Energy, Environment and Climate Action, Vicmap Property",
+   "licence": "CC BY 4.0",
+   "credit": "© State of Victoria (DEECA), Vicmap Property, CC BY 4.0",
+   "open": "Data layers, Click land lots; Site, Suggest site boundary",
+   "tools": [
+    "add_land_lots",
+    "suggest_site_boundary"
+   ],
+   "version": "Live: read from the source when used",
+   "limits": "A property can span several lots."
+  },
+  {
+   "id": "parcels-sa",
+   "family": "parcels",
+   "name": "SA parcel cadastre",
+   "key": "SA",
+   "about": "The allotment under the house, with its plan and certificate of title, as the site boundary.",
+   "coverage": "South Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Land Services SA, Location SA Viewer cadastre",
+   "licence": "CC BY 4.0",
+   "credit": "From the SA Government parcel cadastre",
+   "open": "Site, Suggest site boundary",
+   "tools": [
+    "suggest_site_boundary"
+   ],
+   "version": "Live: read from the source when used",
+   "limits": "One parcel at a point, for a site boundary; not a layer of lots. Confirm lengths against the certificate of title."
+  },
+  {
+   "id": "parcels-qld",
+   "family": "parcels",
+   "name": "Queensland cadastre",
+   "key": "QLD",
+   "about": "The lot on plan under the house, as the site boundary.",
+   "coverage": "Queensland",
+   "countries": [
+    "AU"
+   ],
+   "source": "Queensland Department of Resources, Land Parcel Property Framework",
+   "licence": "CC BY 4.0",
+   "credit": "From the Queensland cadastre",
+   "open": "Site, Suggest site boundary",
+   "tools": [
+    "suggest_site_boundary"
+   ],
+   "version": "Live: read from the source when used",
+   "limits": "One parcel at a point, for a site boundary."
+  },
+  {
+   "id": "parcels-tas",
+   "family": "parcels",
+   "name": "Tasmanian cadastre (theLIST)",
+   "key": "TAS",
+   "about": "The parcel under the house with its PID and title, as the site boundary.",
+   "coverage": "Tasmania",
+   "countries": [
+    "AU"
+   ],
+   "source": "Land Tasmania, theLIST Cadastral Parcels",
+   "licence": "CC BY 4.0",
+   "credit": "From the Tasmanian cadastre (theLIST)",
+   "open": "Site, Suggest site boundary",
+   "tools": [
+    "suggest_site_boundary"
+   ],
+   "version": "Live: read from the source when used",
+   "limits": "One parcel at a point, for a site boundary."
+  },
+  {
+   "id": "feed-dea-hotspots",
+   "family": "feeds",
+   "name": "DEA Hotspots",
+   "key": "dea-hotspots",
+   "about": "Hot pixels seen by polar-orbiting satellites (VIIRS, MODIS, AVHRR) over Australia in the last four hours.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Geoscience Australia, DEA Hotspots",
+   "licence": "CC BY 4.0",
+   "credit": "© Commonwealth of Australia (Geoscience Australia), DEA Hotspots, CC BY 4.0",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 15 minutes; history kept if asked",
+   "limits": "A hotspot is a hot pixel seen from space, not a confirmed fire."
+  },
+  {
+   "id": "feed-firms-viirs-noaa20",
+   "family": "feeds",
+   "name": "NASA FIRMS VIIRS NOAA-20",
+   "key": "firms-viirs-noaa20",
+   "about": "Active fire detections from the NOAA-20 satellite over the last 24 hours, 375 m pixels.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "NASA FIRMS",
+   "licence": "NASA open data",
+   "credit": "NASA FIRMS (Fire Information for Resource Management System), part of NASA’s Earth Science Data and Information System (ESDIS). NASA data, free to use.",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 30 minutes; history kept if asked",
+   "limits": "Clipped to Australia. Not a confirmed fire."
+  },
+  {
+   "id": "feed-firms-viirs-noaa21",
+   "family": "feeds",
+   "name": "NASA FIRMS VIIRS NOAA-21",
+   "key": "firms-viirs-noaa21",
+   "about": "Active fire detections from the NOAA-21 satellite over the last 24 hours, 375 m pixels.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "NASA FIRMS",
+   "licence": "NASA open data",
+   "credit": "NASA FIRMS (Fire Information for Resource Management System), part of NASA’s Earth Science Data and Information System (ESDIS). NASA data, free to use.",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 30 minutes; history kept if asked",
+   "limits": "Clipped to Australia. Not a confirmed fire."
+  },
+  {
+   "id": "feed-firms-modis",
+   "family": "feeds",
+   "name": "NASA FIRMS MODIS",
+   "key": "firms-modis",
+   "about": "Active fire detections from MODIS over the last 24 hours, 1 km pixels.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "NASA FIRMS",
+   "licence": "NASA open data",
+   "credit": "NASA FIRMS (Fire Information for Resource Management System), part of NASA’s Earth Science Data and Information System (ESDIS). NASA data, free to use.",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 30 minutes; history kept if asked",
+   "limits": "Clipped to Australia. Coarse pixels."
+  },
+  {
+   "id": "feed-nsw-rfs-incidents",
+   "family": "feeds",
+   "name": "NSW RFS major incidents",
+   "key": "nsw-rfs-incidents",
+   "about": "Each major incident’s point and, where mapped, its fire outline, with its alert level.",
+   "coverage": "New South Wales",
+   "countries": [
+    "AU"
+   ],
+   "source": "NSW Rural Fire Service",
+   "licence": "CC BY 4.0",
+   "credit": "© State of New South Wales (NSW Rural Fire Service). For current information go to www.rfs.nsw.gov.au. CC BY 4.0",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 10 minutes; history kept if asked",
+   "limits": "For awareness: follow the RFS for warnings."
+  },
+  {
+   "id": "feed-qld-bushfires",
+   "family": "feeds",
+   "name": "Queensland current bushfires",
+   "key": "qld-bushfires",
+   "about": "Current bushfire incidents with their warning level.",
+   "coverage": "Queensland",
+   "countries": [
+    "AU"
+   ],
+   "source": "Queensland Fire Department",
+   "licence": "CC BY 4.0",
+   "credit": "© State of Queensland (Queensland Fire Department), current bushfire incidents, CC BY 4.0",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 10 minutes; history kept if asked",
+   "limits": "For awareness only."
+  },
+  {
+   "id": "feed-qld-bushfires-cap",
+   "family": "feeds",
+   "name": "Queensland bushfire warnings (CAP-AU)",
+   "key": "qld-bushfires-cap",
+   "about": "The same warnings in the Common Alerting Protocol, with their areas and severity.",
+   "coverage": "Queensland",
+   "countries": [
+    "AU"
+   ],
+   "source": "Queensland Fire Department",
+   "licence": "CC BY 4.0",
+   "credit": "© State of Queensland (Queensland Fire Department), current bushfire incidents, CC BY 4.0",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 10 minutes; history kept if asked",
+   "limits": "For awareness only."
+  },
+  {
+   "id": "feed-wa-warnings",
+   "family": "feeds",
+   "name": "Emergency WA warnings",
+   "key": "wa-warnings",
+   "about": "Current warnings from Emergency WA with their areas.",
+   "coverage": "Western Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Department of Fire and Emergency Services (WA)",
+   "licence": "CC BY-ND 4.0",
+   "credit": "© Government of Western Australia (Department of Fire and Emergency Services)",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 10 minutes; history kept if asked",
+   "limits": "No derivatives: shown as published, with the credit."
+  },
+  {
+   "id": "feed-wa-incidents",
+   "family": "feeds",
+   "name": "Emergency WA incidents",
+   "key": "wa-incidents",
+   "about": "Current incidents from Emergency WA.",
+   "coverage": "Western Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Department of Fire and Emergency Services (WA)",
+   "licence": "CC BY-ND 4.0",
+   "credit": "© Government of Western Australia (Department of Fire and Emergency Services)",
+   "open": "Data layers, Add a live feed",
+   "tools": [
+    "add_live_feed",
+    "refresh_live_feed",
+    "snapshot_live_feed"
+   ],
+   "version": "Live: read again every 10 minutes; history kept if asked",
+   "limits": "No derivatives: shown as published, with the credit."
+  },
+  {
+   "id": "gnaf",
+   "family": "places",
+   "name": "Australian addresses (G-NAF)",
+   "about": "Every Australian street address with its point, published in pieces by postcode, so a table of addresses becomes points with no geocoding service: exact, street or locality matches, with a report.",
+   "coverage": "Australia",
+   "countries": [
+    "AU"
+   ],
+   "source": "Geoscape Australia, Geocoded National Address File (open release)",
+   "licence": "Open G-NAF EULA (CC BY 4.0, not for mailing lists)",
+   "credit": "Incorporates or developed using G-NAF © Geoscape Australia licensed by the Commonwealth of Australia under the Open Geo-coded National Address File (G-NAF) End User Licence Agreement.",
+   "open": "Data layers, Bring a table (a column of addresses)",
+   "tools": [
+    "geocode_addresses"
+   ],
+   "version": "G-NAF open release of August 2026",
+   "limits": "Not for making a list of addresses to send mail to. A new estate may not be in it yet."
+  },
+  {
+   "id": "airports",
+   "family": "places",
+   "name": "The world’s airports (OurAirports)",
+   "about": "Every large and medium airport with scheduled service by its IATA code, for routes from a table of codes (SYD to LAX), each drawn along its great circle.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "OurAirports",
+   "licence": "Public domain",
+   "credit": "Airports: OurAirports (public domain)",
+   "open": "Data layers, Add, Routes from a table",
+   "tools": [
+    "add_routes"
+   ],
+   "version": "Copied Dec 2026",
+   "limits": "Small airstrips and heliports are left out."
+  },
+  {
+   "id": "world-land",
+   "family": "places",
+   "name": "Land of the world (Natural Earth)",
+   "about": "The coastlines of the world at 1:110 million, so a map picture on a world projection (Equal Earth, a globe) draws its own land.",
+   "coverage": "The whole world",
+   "countries": [
+    "World"
+   ],
+   "source": "Natural Earth",
+   "licence": "Public domain",
+   "credit": "Land: Natural Earth",
+   "open": "Analysis, Map picture, World",
+   "tools": [
+    "make_chart"
+   ],
+   "version": "Natural Earth 1:110m land",
+   "limits": "For whole-world pictures only: too coarse for a country close up."
+  },
+  {
+   "id": "codepacks",
+   "family": "reference",
+   "name": "Design code packs",
+   "about": "Built-in rule packs for houses and small buildings: the NCC and every Australian state’s housing codes, New Zealand, the UK and Ireland, the US and Canada, Singapore, France, Spain and Germany. Each rule cites its clause and source.",
+   "coverage": "Australia, New Zealand, the UK, Ireland, the US, Canada, Singapore, France, Spain, Germany",
+   "countries": [
+    "AU",
+    "NZ",
+    "UK",
+    "IE",
+    "US",
+    "CA",
+    "SG",
+    "FR",
+    "ES",
+    "DE"
+   ],
+   "count": 50,
+   "source": "Each jurisdiction’s published code (cited per rule)",
+   "licence": "Plotlay’s own summaries; the codes stay their publishers’",
+   "credit": "Reference only: check the current instrument",
+   "open": "Design codes",
+   "tools": [
+    "list_rule_packs",
+    "set_project_rule_packs",
+    "list_rules"
+   ],
+   "version": "Each pack carries its own version and checked date",
+   "limits": "Reference only, never a compliance certificate. Many are marked indicative."
+  },
+  {
+   "id": "library",
+   "family": "reference",
+   "name": "The Library",
+   "about": "About 4,900 items to place in plan and 3D: kitchens, bathrooms, furniture, lighting and power, heating, fire and evacuation equipment, services, site and play equipment, each with its 3D recipe, plan symbol and schedule details.",
+   "coverage": "Everywhere (Australian sizes first)",
+   "countries": [
+    "World"
+   ],
+   "source": "Plotlay",
+   "licence": "Plotlay",
+   "credit": "",
+   "open": "Library",
+   "tools": [
+    "search_library",
+    "copy_library_item"
+   ],
+   "version": "Grows with each release",
+   "limits": "Generic items named by what they are; a supplier’s exact product comes from its catalogue."
+  },
+  {
+   "id": "plants",
+   "family": "reference",
+   "name": "The plant list",
+   "about": "Outdoor plants with mature size, origin, climate zones (NCC and USDA), water, sun, frost, roots and flammability: Australian natives for every state first, then the world, fruit and vegetables.",
+   "coverage": "Australia first, then New Zealand, Britain, North America, the Mediterranean, southern Africa and the tropics",
+   "countries": [
+    "World"
+   ],
+   "count": 1322,
+   "source": "Plotlay, from published horticultural references",
+   "licence": "Plotlay",
+   "credit": "",
+   "open": "Library, Plants",
+   "tools": [
+    "search_plants",
+    "suggest_plants",
+    "plant_details"
+   ],
+   "version": "Grows with each release",
+   "limits": "Check weed status with your council: it changes by area."
+  },
+  {
+   "id": "pricebook",
+   "family": "reference",
+   "name": "Australian price book",
+   "about": "Typical 2026 Australian prices for building work, by trade and line (supply and install, excluding GST, capital city), the base every estimate is priced from.",
+   "coverage": "Australia (adjusted for other places)",
+   "countries": [
+    "AU"
+   ],
+   "count": 416,
+   "source": "Published trade rate and cost guides, and estimates where none could be read (each line says which)",
+   "licence": "Plotlay",
+   "credit": "Indicative only",
+   "open": "Estimates",
+   "tools": [
+    "estimate",
+    "get_estimate"
+   ],
+   "version": "Version 2026.10",
+   "limits": "Indicative only: verify every figure with quotes."
+  },
+  {
+   "id": "costfactors",
+   "family": "reference",
+   "name": "Cost levels and exchange rates",
+   "about": "Building cost levels for 32 countries and regions against the Australian price book (labour, materials and products apart), their taxes and currencies, and dated European Central Bank exchange rates.",
+   "coverage": "32 countries and regions",
+   "countries": [
+    "World"
+   ],
+   "count": 32,
+   "source": "International construction cost comparisons; Frankfurter (ECB reference rates)",
+   "licence": "Plotlay (factors); ECB rates are free to use",
+   "credit": "Exchange rates: European Central Bank via Frankfurter",
+   "open": "Estimates, Where the project is",
+   "tools": [
+    "estimate",
+    "set_quantities_currency"
+   ],
+   "version": "Factors 17 Oct 2026; rates refreshed when used",
+   "limits": "Each factor is a judgement for house-scale work, not a published figure; every one can be edited or switched off."
+  },
+  {
+   "id": "sun",
+   "family": "reference",
+   "name": "Sun position (NOAA)",
+   "about": "Where the sun is for any place and minute, from NOAA’s solar position equations: the 3D view’s light and shadows, sun hours, shadow studies and city-scale overshadowing.",
+   "coverage": "Everywhere",
+   "countries": [
+    "World"
+   ],
+   "source": "NOAA Global Monitoring Laboratory solar position equations",
+   "licence": "Public domain",
+   "credit": "",
+   "open": "3D view, Sun; Analyse, Sun hours",
+   "tools": [
+    "sun_hours",
+    "shade_at",
+    "sun_city",
+    "sun_by_month"
+   ],
+   "version": "Good to a fraction of a degree from 1800 to 2100",
+   "limits": "Clear sky: cloud is not modelled."
+  },
+  {
+   "id": "roadrules",
+   "family": "reference",
+   "name": "Road rules and rush hour slowdowns",
+   "about": "For drive times with road rules on: the usual speed limit for each kind of road in Australia and the United States, city default limits, waits at lights and junctions, and the city-wide morning and evening rush hour slowdowns TomTom publishes for Adelaide, Miami and New York.",
+   "coverage": "Australia and the United States",
+   "countries": [
+    "AU",
+    "US"
+   ],
+   "count": 6,
+   "source": "Australian Road Rules, US state statutes and city rules, TomTom Traffic Index 2025 (read 18 Nov 2026)",
+   "licence": "Cited figures",
+   "credit": "Rush hour: TomTom Traffic Index 2025",
+   "open": "Data layers, Analyse, How long by car, Road rules",
+   "tools": [
+    "drive_times"
+   ],
+   "version": "TomTom Traffic Index 2025",
+   "limits": "A city-wide average slowdown applied evenly to every trip: how much longer a typical trip takes at that hour, not which roads jam. Not a traffic forecast."
+  },
+  {
+   "id": "heat",
+   "family": "reference",
+   "name": "Land cover and surface heat (CSIRO)",
+   "about": "CSIRO’s published relationship between land cover and daytime land surface temperature, so trees on a car park show the direction and rough size of the change.",
+   "coverage": "Calibrated in Darwin; indicative elsewhere",
+   "countries": [
+    "AU"
+   ],
+   "source": "Meyers, Langston, Devereux and Lin (2020), CSIRO, Table 4",
+   "licence": "Cited",
+   "credit": "CSIRO (Meyers et al. 2020), Darwin",
+   "open": "Data layers, What if the ground changed?",
+   "tools": [
+    "cover_what_if"
+   ],
+   "version": "2020 study",
+   "limits": "Never a forecast: surface temperature, not air temperature."
+  },
+  {
+   "id": "floodhazard",
+   "family": "reference",
+   "name": "Flood hazard curves (Australian Rainfall and Runoff)",
+   "about": "The combined hazard classes H1 to H6 from depth and velocity, so a flood study’s grids read as hazard on the map.",
+   "coverage": "Australia (any flood study you bring)",
+   "countries": [
+    "AU"
+   ],
+   "source": "Australian Rainfall and Runoff 2019, Book 6 Chapter 7 (Smith, Davey and Cox 2014; AIDR Guideline 7-3)",
+   "licence": "Cited",
+   "credit": "Hazard classes: Australian Rainfall and Runoff 2019",
+   "open": "Data layers, Value maps, Flood study",
+   "tools": [
+    "flood_study"
+   ],
+   "version": "ARR 2019",
+   "limits": "For awareness only. The flood study itself is the council’s or state’s, brought as a file."
+  }
+ ]
+}
